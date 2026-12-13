@@ -76,19 +76,3 @@
 -->
 
 <br/>
-
-
-## 📌 Pinned
-
-<p align="center">
-  <a href="https://github.com/nayoon0128/REPO_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nayoon0128&repo=REPO_1&theme=transparent&hide_border=true&title_color=3A9EE8&icon_color=3A9EE8&text_color=8B949E" alt="REPO_1"/></a>
-  <a href="https://github.com/nayoon0128/REPO_2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nayoon0128&repo=REPO_2&theme=transparent&hide_border=true&title_color=3A9EE8&icon_color=3A9EE8&text_color=8B949E" alt="REPO_2"/></a>
-</p>
-
-
-
-
-<!-- ================= FOOTER ================= -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8FD3FE,100:3A9EE8&height=110&section=footer" width="100%" alt=""/>
-</p>
